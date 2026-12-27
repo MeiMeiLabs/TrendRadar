@@ -29,7 +29,7 @@ Deploy in <strong>30 seconds</strong> — Say goodbye to endless scrolling, only
 
 
 [![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-Automation-2088FF?style=flat-square&logo=github-actions&logoColor=white)](https://github.com/sansan0/TrendRadar)
-[![GitHub Pages](https://img.shields.io/badge/GitHub_Pages-Deployment-4285F4?style=flat-square&logo=github&logoColor=white)](https://sansan0.github.io/TrendRadar)
+[![GitHub Pages](https://img.shields.io/badge/GitHub_Pages-Deployment-4285F4?style=flat-square&logo=github&logoColor=white)](https://meimeilabs.github.io/TrendRadar/)
 [![Docker](https://img.shields.io/badge/Docker-Deployment-2496ED?style=flat-square&logo=docker&logoColor=white)](https://hub.docker.com/r/wantcat/trendradar)
 [![MCP Support](https://img.shields.io/badge/MCP-AI_Analysis-FF6B6B?style=flat-square&logo=ai&logoColor=white)](https://modelcontextprotocol.io/)
 [![AI Analysis Push](https://img.shields.io/badge/AI-Analysis_Push-FF6B6B?style=flat-square&logo=openai&logoColor=white)](#)
@@ -935,7 +935,7 @@ Supports RSS/Atom feed crawling, keyword-based grouping and statistics (consiste
 
 A web-based graphical configuration interface — no need to manually edit YAML files. Complete all configuration changes and exports through simple forms.
 
-👉 **Try it online**: [https://sansan0.github.io/TrendRadar/](https://sansan0.github.io/TrendRadar/)
+👉 **Try it online**: [https://meimeilabs.github.io/TrendRadar/docs/](https://meimeilabs.github.io/TrendRadar/docs/)
 
 <img src="/_image/editor.png" alt="Visual Configuration Editor" width="80%">
 
@@ -1115,7 +1115,7 @@ After running, the `index.html` generated in the root directory is the complete 
 
 > **Deployment**: Click **Use this template** to create your repository, then deploy to Cloudflare Pages or GitHub Pages.
 >
-> **💡 Tip**: Enable GitHub Pages for an online URL. Go to Settings → Pages to enable. [Preview Effect](https://sansan0.github.io/TrendRadar/)
+> **💡 Tip**: Enable GitHub Pages for an online URL. Go to Settings → Pages to enable. [Preview Effect](https://meimeilabs.github.io/TrendRadar/)
 >
 > ⚠️ The GitHub Actions auto-storage feature has been discontinued (this approach caused excessive load on GitHub servers, affecting platform stability).
 
